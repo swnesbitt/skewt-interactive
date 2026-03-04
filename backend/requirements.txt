@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+a2wsgi
+xarray
+cfgrib
+s3fs
+sharppy
+aiohttp
+netCDF4
+metpy
